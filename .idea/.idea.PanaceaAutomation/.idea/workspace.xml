@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cf0f64ac-bd98-4618-87a3-277f14c98d23" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/UIAutomationFramework/Features/Booking.feature" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/UIAutomationFramework/Hooks/Hooks.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/UIAutomationFramework/Pages/AdminPage.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/UIAutomationFramework/Pages/BasePage.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/UIAutomationFramework/Pages/HomePage.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/UIAutomationFramework/Pages/RoomPage.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/UIAutomationFramework/Steps/AdminPageSteps.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/UIAutomationFramework/Steps/HomePageSteps.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/UIAutomationFramework/Steps/RoomPageSteps.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c8e2437db6ae4234a9750d82ddc5f1b814d7c8/15/11fe554f/TaskEx.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c8e2437db6ae4234a9750d82ddc5f1b814d7c8/76/1c7f4ac7/BatchingTestExecutionSink.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/280fe5b134820dde85398113fba17cc94153828221b90e4cae154d9abfea/Connection.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/3fad8e3b42a0f7ae367986c4177c844d48c22c6e8a9ebc5ec7c60ad5e677267/TaskAwaitAdapter.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/44b446a346efde2ea188cdf59b13bdb080ee7eca377d7460862739f5dfb4f6a2/PlaywrightImpl.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/55184ee5fa7c8c55486177a6673366899ed6e23d6aa88d6c712e51da9f3c9418/FrameGotoOptions.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/5b5d236a16d3f81b3ea767cfab7f971126fc598a3063eb343e9c65aa7f1b31/AsyncMethodHelper.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/83d0b21bbb354c4d1858b0c9214731845e85cfe89c2feedb2f88ab5fc9573/FrameClickOptions.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/9a06ff41ed8c0e976a3fcd97f96b6563c97bfca9d365ec7fa8ed9e1f4c5490/Page.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/ad479a1ecca1483274ef5236a05596bbae8a4cdac1bd8935c381ba6e9d4ceb/Locator.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/b41eb2e31a5e5e9615812262ae7d5a3e56cfc42c5382e168ec450937a4f4a7/Frame.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/b847f84fb84514a3db9c622db169924f90144a9cda6e603998b2777eac2754/Playwright.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/da75eb467b0a48e1795a21029b138424f22af5cf63cb919a2aea3ba611cbe82/ChannelOwner.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/f96376124bb4495e43c98d2166b368fa9fc6dee3a898fb3095fa9a74f5336e/TimeoutSettings.cs" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="34hoRGzocnqsnOIg6hwS7q5DsDt" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;2ef3f243-3a5e-43fd-ba9b-8e689bb9b52e.executor&quot;: &quot;Debug&quot;,
+    &quot;5b7e32f6-190b-4a23-8b46-1d7e36763f5b.executor&quot;: &quot;Debug&quot;,
+    &quot;91ae5d4d-968e-44b9-a30e-5b023245344d.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;ef8aea81-3502-44b6-8d4a-652325953784.executor&quot;: &quot;Debug&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="2ef3f243-3a5e-43fd-ba9b-8e689bb9b52e" />
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cf0f64ac-bd98-4618-87a3-277f14c98d23" name="Changes" comment="" />
+      <created>1761675155468</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761675155468</updated>
+      <workItem from="1761675156855" duration="18000" />
+      <workItem from="1761675195103" duration="35828000" />
+      <workItem from="1761750086655" duration="46458000" />
+      <workItem from="1762040926047" duration="13258000" />
+      <workItem from="1768915071203" duration="14000" />
+      <workItem from="1768915549845" duration="376000" />
+      <workItem from="1768915963297" duration="47000" />
+      <workItem from="1768916019572" duration="233000" />
+      <workItem from="1768916312925" duration="93000" />
+      <workItem from="1768916414859" duration="115000" />
+      <workItem from="1768916581401" duration="25394000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+</project>
